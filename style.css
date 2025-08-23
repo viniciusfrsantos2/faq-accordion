@@ -82,6 +82,10 @@ article.content > .content-title {
     width: 80%;
 }
 
+article.content > .content-title:hover {
+    color: rgb(214, 59, 214);
+}
+
 button {
     border: 0;
     outline: 0;
